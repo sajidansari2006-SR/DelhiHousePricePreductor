@@ -1,0 +1,76 @@
+{
+  "localities": [
+    "Alaknanda",
+    "Budh Vihar",
+    "Budh Vihar Phase 1",
+    "Chhattarpur",
+    "Chhattarpur Enclave Phase2",
+    "Chittaranjan Park",
+    "Commonwealth Games Village 2010",
+    "Dilshad Garden",
+    "Dwarka",
+    "Dwarka Mor",
+    "Dwarka Sector 12",
+    "Dwarka Sector 24",
+    "Geeta Colony",
+    "Greater Kailash",
+    "Hauz Khas",
+    "Kalkaji",
+    "Karol Bagh",
+    "Kirti Nagar",
+    "Lajpat Nagar",
+    "Lajpat Nagar 2",
+    "Lajpat Nagar 3",
+    "Laxmi Nagar",
+    "Mahavir Enclave",
+    "Mahavir Enclave Part 1",
+    "Malviya Nagar",
+    "Mathura Road",
+    "Mehrauli",
+    "Narela",
+    "New Friends Colony",
+    "Okhla",
+    "Paschim Vihar",
+    "Patel Nagar",
+    "Patel Nagar West",
+    "Punjabi Bagh",
+    "Punjabi Bagh West",
+    "Rohini Sector 23",
+    "Rohini Sector 24",
+    "Rohini Sector 25",
+    "Safdarjung Enclave",
+    "Saket",
+    "Shahdara",
+    "Sheikh Sarai",
+    "Sheikh Sarai Phase 1",
+    "Sultanpur",
+    "Uttam Nagar",
+    "Uttam Nagar West",
+    "Vasant Kunj",
+    "Vasundhara Enclave",
+    "Other"
+  ],
+  "property_types": [
+    "Apartment",
+    "Builder_Floor"
+  ],
+  "furnishings": [
+    "Furnished",
+    "Semi-Furnished",
+    "Unfurnished"
+  ],
+  "transactions": [
+    "New_Property",
+    "Resale"
+  ],
+  "statuses": [
+    "Almost_ready",
+    "Ready_to_move"
+  ],
+  "metrics": {
+    "r2_score": 0.8116,
+    "mae_inr": 6162257.27,
+    "train_samples": 1007,
+    "test_samples": 252
+  }
+}
